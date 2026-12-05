@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+
+  <title>Le site de Pascal Delfosse - Artiste Contemporain</title>
+
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="icon" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/favicondepascal.png" type="image/png">
+                          
+<!-- Lier le menu social -->
+  <link rel="stylesheet" type="text/css" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/style.css"><script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/script.js"></script>
+
+<!-- menu social --> 
+  <nav class="social-menu">
+    <ul>
+      <li><a href="https://fr.pinterest.com/pascal509/mes-tableaux-tous-genre/" target="_blank">Pinterest</a></li>
+      <li><a href="https://www.flickr.com/photos/delfossepascal" target="_blank">Flickr</a></li>
+      <li><a href="https://www.tumblr.com/lestoilesdepascal" target="_blank">Tumblr</a></li>
+      <li><a href="https://x.com/PascalDelfossee" target="_blank">X</a></li>
+      
+      <li><a href="https://www.youtube.com/c/DelfossePascal" target="_blank">YouTube</a></li>
+    </ul> 
+  </nav>
+
+
+<!-- Lier le fichier JavaScript du menu -->
+<script src="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/menu.js" defer></script><link rel="stylesheet" href="https://filedn.eu/llN3kr5vmyEBPIWCwFj3O6h/Site_Web/basedusite.css">
+
+
+    
+</head>
+
+<body>
+
+<!-- Le menu sera injecté ici -->
+<header></header>
+
+
+<div align="center">
+<img border="0" src="Picturepascal/400/02.gif" width="255" height="285"><img border="0" src="Picturepascal/000/42.gif" width="163" height="196"><img border="0" src="Picturepascal/400/22.gif" width="402" height="302"><img border="0" src="Picturepascal/400/12.gif" width="250" height="251"><img border="0" src="Picturepascal/350/02.gif" width="198" height="228"><img border="0" src="Picturepascal/350/25.gif" width="170" height="178"><img border="0" src="Picturepascal/400/09.gif" width="228" height="243"><p>
+&nbsp;</p>
+<table border="6" width="80%" bordercolorlight="#FFFF00" cellspacing="5" cellpadding="7" bordercolordark="#FF6600">
+	<tr>
+		<td align="center"><p align="center">&nbsp;</p></td>
+		<td align="center"><a href="000.html">
+		<img border="0" src="Page01.gif" width="143" height="40"></a></td>
+		<td align="center"><a href="050.html">
+		<img border="0" src="Page02.gif" width="148" height="40"></a></td>
+		<td align="center"><a href="100.html">
+		<img border="0" src="Page03.gif" width="149" height="40"></a></td>
+		<td align="center"><a href="150.html">
+		<img border="0" src="Page04.gif" width="151" height="40"></a></td>
+		<td align="center"><a href="200.html">
+		<img border="0" src="Page05.gif" width="148" height="40"></a></td>
+	</tr>
+	<tr>
+		<td align="center"><a href="250.html">
+		<img border="0" src="Page06.gif" width="149" height="40"></a></td>
+		<td align="center"><a href="300.html">
+		<img border="0" src="Page07.gif" width="146" height="40"></a></td>
+		<td align="center"><a href="350.html">
+		<img border="0" src="Page08.gif" width="149" height="40"></a></td>
+		<td align="center"><a href="400.html">
+		<img border="0" src="Page09.gif" width="149" height="40"></a></td>
+		<td align="center"><a href="450.html">
+		<img border="0" src="Page10.gif" width="143" height="40"></a></td>
+		<td align="center"><a href="500.html">
+		<img border="0" src="Page11.gif" width="134" height="40"></a></td>
+	</tr>
+	</table>
+<p>&nbsp;</p>
+<p><img border="0" src="Picturepascal/400/21.gif" width="226" height="314">
+<img border="0" src="Picturepascal/400/22.gif" width="402" height="302">
+<img border="0" src="Picturepascal/400/26.gif" width="329" height="300">
+<img border="0" src="Picturepascal/400/20.gif" width="400" height="204">
+<img border="0" src="Picturepascal/400/08.gif" width="259" height="299">
+</p>	
+
+
+   <script>
+        function getRandomPastelColor() {
+            const r = Math.floor(Math.random() * 128 + 128); // Valeurs entre 128 et 255
+            const g = Math.floor(Math.random() * 128 + 128); // Valeurs entre 128 et 255
+            const b = Math.floor(Math.random() * 128 + 128); // Valeurs entre 128 et 255
+            return `rgb(${r}, ${g}, ${b})`; // Retourne une couleur pastel
+        }
+
+        function changeCellColor() {
+            const cells = document.querySelectorAll('td');
+            cells.forEach(cell => {
+                const randomColor = getRandomPastelColor();
+                cell.style.backgroundColor = randomColor; // Change la couleur des cellules
+            });
+        }
+
+        function changeBackgroundColor() {
+            const randomColor = getRandomPastelColor();
+            document.body.style.backgroundColor = randomColor; // Change la couleur de fond
+        }
+
+        setInterval(changeCellColor, 2000); // Change la couleur des cellules toutes les 2 secondes
+        setInterval(changeBackgroundColor, 3000); // Change la couleur de fond toutes les 3 secondes
+    </script>
+    
+     
+</body>
+</html>
